@@ -14,3 +14,7 @@ The user interface is similar to that of other chatbots. It is also fairly bareb
 # Example of field input: 
 Server Address: http://localhost:11434  
 Name of LLM Model: qwen2.5vl:7b
+
+![Example Screenshot]()
+![Example Screenshot](src/assets/chat_page_example.png)
+<img src="src/assets/landing_page_example.png" alt="Alt text" width="400">
